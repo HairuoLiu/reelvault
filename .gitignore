@@ -1,0 +1,21 @@
+# macOS 垃圾文件
+.DS_Store
+._*
+.Spotlight-V100
+.fseventsd
+.Trashes
+.TemporaryItems
+
+# Windows 垃圾文件
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Node
+node_modules/
+
+# 索引运行时产物（由脚本生成，非事实源）
+_verify/*.tmp
+_verify/*.lock
+*.pending
